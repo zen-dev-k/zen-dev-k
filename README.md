@@ -111,7 +111,7 @@
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/zzen.devv%40gmail.com-FFE0CC?style=flat&logo=gmail&logoColor=A06030)](mailto:zzen.devv@gmail.com)
+[![Gmail](https://img.shields.io/badge/zen.dev.k%40gmail.com-FFE0CC?style=flat&logo=gmail&logoColor=A06030)](mailto:zen.dev.k@gmail.com)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/@zzen--devv-C8E4FF?style=flat&logo=github&logoColor=4A7FA8)](https://github.com/zzen-devv)
 
