@@ -95,7 +95,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=zzen-devv&background=F4F9FF&border=B8D8F0&ring=7AB8E8&fire=FFD4B8&currStreakLabel=4A7FA8&sideLabels=6A90A8&dates=8AAAC4&currStreakNum=4A7FA8&sideNums=4A7FA8&stroke=B8D8F0" height="165"/>
+<img src="https://streak-stats.demolab.com/?user=zen-dev-k&background=F4F9FF&border=B8D8F0&ring=7AB8E8&fire=FFD4B8&currStreakLabel=4A7FA8&sideLabels=6A90A8&dates=8AAAC4&currStreakNum=4A7FA8&sideNums=4A7FA8&stroke=B8D8F0" height="165"/>
 
 </div>
 
@@ -113,7 +113,7 @@
 
 [![Gmail](https://img.shields.io/badge/zen.dev.k%40gmail.com-FFE0CC?style=flat&logo=gmail&logoColor=A06030)](mailto:zen.dev.k@gmail.com)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/@zzen--devv-C8E4FF?style=flat&logo=github&logoColor=4A7FA8)](https://github.com/zzen-devv)
+[![GitHub](https://img.shields.io/badge/@zen--dev--k-C8E4FF?style=flat&logo=github&logoColor=4A7FA8)](https://github.com/zen-dev-k)
 
 </div>
 
